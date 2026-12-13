@@ -28,7 +28,7 @@ vi.stubGlobal("game", {
     },
 });
 
-import { getHashCode, truncateStringWithEllipsis, getActorName } from "../src/utils.ts";
+import { getHashCode, truncateStringWithEllipsis, getActorName, getSystemFlags } from "../src/utils.ts";
 import { ActorPF2e } from "foundry-pf2e";
 
 describe("Utility Functions", () => {
@@ -84,6 +84,33 @@ describe("Utility Functions", () => {
                 flags: {},
             } as unknown as ActorPF2e;
             expect(getActorName(actor)).toBe("Standard Name");
+        });
+    });
+
+    describe("getSystemFlags", () => {
+        const withSystem = (id: string) => {
+            vi.stubGlobal("game", { settings: { get: vi.fn() }, system: { id } });
+        };
+
+        it("should return the pf2e flag scope in a PF2e world", () => {
+            withSystem("pf2e");
+            expect(getSystemFlags({ flags: { pf2e: { a: 1 }, sf2e: { a: 2 } } })).toEqual({ a: 1 });
+        });
+
+        it("should return the sf2e flag scope in a Starfinder 2e world", () => {
+            withSystem("sf2e");
+            expect(getSystemFlags({ flags: { pf2e: { a: 1 }, sf2e: { a: 2 } } })).toEqual({ a: 2 });
+        });
+
+        it("should fall back to the pf2e scope when the system scope is missing", () => {
+            withSystem("sf2e");
+            expect(getSystemFlags({ flags: { pf2e: { a: 1 } } })).toEqual({ a: 1 });
+        });
+
+        it("should return undefined when there are no flags", () => {
+            withSystem("sf2e");
+            expect(getSystemFlags({})).toBeUndefined();
+            expect(getSystemFlags(null)).toBeUndefined();
         });
     });
 });

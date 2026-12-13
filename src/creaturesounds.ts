@@ -1,6 +1,6 @@
 import { ActorPF2e, CharacterPF2e, ChatMessagePF2e, NPCPF2e } from "foundry-pf2e";
 import { getSetting, SETTINGS } from "./settings.ts"
-import { getHashCode, logd, isNPC, isCharacter, MODULE_ID, namesFromSoundDatabase, getActorName, namesFromSoundDatabaseByCategory } from "./utils.ts";
+import { getHashCode, logd, isNPC, isCharacter, MODULE_ID, namesFromSoundDatabase, getActorName, namesFromSoundDatabaseByCategory, getSystemFlags } from "./utils.ts";
 import * as importedDb from '../databases/creature_sounds_db.json' with { type: "json" };
 import { getCustomSoundSet } from "./customsoundsdb.ts";
 
@@ -298,7 +298,7 @@ export function getSoundsOfType(soundSet: SoundSet, soundType: SoundType): strin
 }
 
 export function extractTraits(actor: ActorPF2e): string[] {
-    const rollOptions = actor.flags.pf2e.rollOptions.all;
+    const rollOptions = getSystemFlags(actor)?.rollOptions?.all ?? {};
     const traits = [];
     for (const key in rollOptions) {
         if (key.startsWith("self:trait:") || key.startsWith("origin:trait:")) {
@@ -360,7 +360,7 @@ function getGenderFromBlurb(actor: NPCPF2e): "female" | "male" | null {
 }
 
 export function extractSize(actor: ActorPF2e): number {
-    const rollOptions = actor.flags.pf2e.rollOptions.all;
+    const rollOptions = getSystemFlags(actor)?.rollOptions?.all ?? {};
     const regex = /^(self|origin):size:(\d+)$/;
     for (const key in rollOptions) {
         const matches = key.match(regex);

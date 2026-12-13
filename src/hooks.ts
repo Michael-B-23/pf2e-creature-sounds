@@ -4,7 +4,7 @@ import { ActorSoundSelectApp } from "./ui/actorsoundselect.ts";
 import { ActorPF2e, ChatMessagePF2e, CreaturePF2e, CreatureSheetPF2e } from "foundry-pf2e";
 import { registerCustomSoundsDb, migrateCustomSoundDatabase } from "./customsoundsdb.ts";
 import { loadSoundboardUI } from "./ui/soundboard.ts";
-import { getHtmlElement, logd } from "./utils.ts";
+import { getHtmlElement, getSystemFlags, logd } from "./utils.ts";
 import PlaylistDirectory from "foundry-pf2e/foundry/client/applications/sidebar/tabs/playlist-directory.mjs";
 
 Hooks.on("init", () => {
@@ -63,7 +63,8 @@ Hooks.on("renderPlaylistDirectory", (_app: PlaylistDirectory, htmlOrJquery: JQue
 });
 
 function getMessageType(message: ChatMessagePF2e) {
-    return message.flags?.pf2e?.context?.type ?? message.flags?.pf2e?.origin?.type;
+    const systemFlags = getSystemFlags(message);
+    return systemFlags?.context?.type ?? systemFlags?.origin?.type;
 }
 
 function hook<T extends unknown[]>(func: (...args: T) => void, ...args: T): HookRunner<T> {

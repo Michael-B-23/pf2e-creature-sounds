@@ -4,6 +4,17 @@ import { ALL_CATEGORIES, SoundCategory, SoundDatabase, SoundSet, SoundType } fro
 
 export const MODULE_ID = "pf2e-creature-sounds";
 
+/**
+ * Returns the game system's flag scope for a document. The PF2e codebase stores its flags under the
+ * system id, so this is `flags.pf2e` in PF2e worlds and `flags.sf2e` in Starfinder 2e worlds.
+ */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export function getSystemFlags(doc: { flags?: object } | null | undefined): any {
+    const flags = doc?.flags as Record<string, unknown> | undefined;
+    const systemId = (globalThis as { game?: { system?: { id?: string } } }).game?.system?.id ?? "pf2e";
+    return flags?.[systemId] ?? flags?.pf2e;
+}
+
 export function delay(ms: number) {
     return new Promise(resolve => setTimeout(resolve, ms));
 }

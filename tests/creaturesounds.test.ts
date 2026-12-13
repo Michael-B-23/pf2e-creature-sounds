@@ -1,4 +1,4 @@
-import { describe, it, expect, vi } from "vitest";
+import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 
 // Mock the settings module since it depends on Foundry's global game object
 vi.mock("../src/settings.ts", () => ({
@@ -202,6 +202,40 @@ describe("Trait and Size Extraction", () => {
         } as unknown as ActorPF2e;
 
         expect(extractSize(actorNoSize)).toBe(-1);
+    });
+});
+
+describe("Trait and Size Extraction in Starfinder 2e", () => {
+    beforeEach(() => {
+        vi.stubGlobal("game", { system: { id: "sf2e" } });
+    });
+
+    afterEach(() => {
+        vi.unstubAllGlobals();
+    });
+
+    it("should read traits and size from the sf2e flag scope", () => {
+        const actor = {
+            type: "npc",
+            name: "Vesk Soldier",
+            flags: {
+                sf2e: {
+                    rollOptions: {
+                        all: {
+                            "self:trait:humanoid": true,
+                            "self:trait:vesk": true,
+                            "self:size:2": true,
+                        }
+                    }
+                }
+            },
+            system: { details: { blurb: "" } }
+        } as unknown as ActorPF2e;
+
+        const traits = extractTraits(actor);
+        expect(traits).toContain("humanoid");
+        expect(traits).toContain("vesk");
+        expect(extractSize(actor)).toBe(2);
     });
 });
 

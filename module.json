@@ -33,6 +33,15 @@
               "minimum": "6.7.2",
               "verified": "7.2.2"
             }
+          },
+          {
+            "id": "sf2e",
+            "type": "system",
+            "manifest": "https://raw.githubusercontent.com/foundryvtt/pf2e/v14-dev/system.sf2e.json",
+            "compatibility": {
+              "minimum": "1.7.2",
+              "verified": "1.7.2"
+            }
           }
         ]
     },
