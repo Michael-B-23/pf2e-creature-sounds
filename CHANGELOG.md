@@ -5,7 +5,7 @@
 - bat and rat swarm matching added
 - Play creature sounds on the Environment channel
 - Change creature sound volume setting to world scope
-- Starfinder 2nd Edition (sf2e) system support
+- Starfinder 2nd Edition (sf2e) system support, with sound matching for Starfinder creatures
 
 ## [2.0.0] - 2026-09-05
 
