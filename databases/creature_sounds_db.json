@@ -23,7 +23,9 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Khron_Monster_Library/Aberration/Aberration_Death/CREAHmn_Aberration_Death_04.m4a",
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Khron_Monster_Library/Aberration/Aberration_Death/CREAHmn_Aberration_Death_05.m4a"
         ],
-        "creatures": [],
+        "creatures": [
+            "Appendage Cluster"
+        ],
         "keywords": [
             "destrachan",
             "isgulug",
@@ -1738,8 +1740,7 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Humanoid_Creatures_2/Male_Zombie/CREAHmn_Zombie Death Throaty Snarling Airy Breathy Short 06_ESM_HC2.m4a"
         ],
         "creatures": [
-            "Crest-Eater Necrograft Zombie",
-            "Squox Biotech Zombie"
+            "Xoalat"
         ],
         "keywords": [
             "void zombie",
@@ -1996,7 +1997,8 @@
         ],
         "creatures": [
             "Shade (Universe)",
-            "Merfolk Wavecaller"
+            "Merfolk Wavecaller",
+            "Functionary Agent"
         ],
         "keywords": [],
         "traits": [
@@ -2058,7 +2060,9 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Human Vocals Vol2/Agnes/Death/NPC_Agnes_Death_5.m4a",
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Human Vocals Vol2/Agnes/Death/NPC_Agnes_Death_6.m4a"
         ],
-        "creatures": [],
+        "creatures": [
+            "Stillward Sentinel"
+        ],
         "keywords": [
             "samsaran anchorite"
         ],
@@ -2124,7 +2128,9 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Human Vocals Vol2/Alex/Death/Hero_Alex_Death_6.m4a",
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Human Vocals Vol2/Alex/Death/Hero_Alex_Death_7.m4a"
         ],
-        "creatures": [],
+        "creatures": [
+            "Security Arcanotech Agent"
+        ],
         "keywords": [
             "adlet",
             "azer",
@@ -2192,7 +2198,9 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Human Vocals Vol2/Chloe/Death/Hero_Chloe_Death_4.m4a",
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Human Vocals Vol2/Chloe/Death/Hero_Chloe_Death_5.m4a"
         ],
-        "creatures": [],
+        "creatures": [
+            "Security Sharpshooter"
+        ],
         "keywords": [
             "ganzi martial artist"
         ],
@@ -2247,7 +2255,9 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Human Vocals Vol2/Esmerelda/Death/NPC_Esmeralda_Death_4.m4a",
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Human Vocals Vol2/Esmerelda/Death/NPC_Esmeralda_Death_5.m4a"
         ],
-        "creatures": [],
+        "creatures": [
+            "Entrepreneurial Agent"
+        ],
         "keywords": [
             "sylph sneak",
             "munagola"
@@ -2320,7 +2330,8 @@
         ],
         "creatures": [
             "Changeling Exile",
-            "Lyrakien"
+            "Lyrakien",
+            "Retail Employee of the Month"
         ],
         "keywords": [
             "huldra"
@@ -2382,7 +2393,8 @@
         ],
         "creatures": [
             "Kanya",
-            "Veranallia"
+            "Veranallia",
+            "Executive Protection Agent"
         ],
         "keywords": [
             "catrina",
@@ -2427,7 +2439,8 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Human Vocals Vol2/Robin/Death/Robin_Archer_Death_By_Explosion_3.m4a"
         ],
         "creatures": [
-            "Axiomite"
+            "Axiomite",
+            "Graviton Assassin"
         ],
         "keywords": [
             "triton",
@@ -2665,7 +2678,8 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Human Vocals Vol2/Arthur/Death/Hero_Arthur_Death_10.m4a"
         ],
         "creatures": [
-            "Caligni Hunter"
+            "Caligni Hunter",
+            "Surveillance Mage"
         ],
         "keywords": [
             "Tattoo Guardian",
@@ -2728,7 +2742,9 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Human Vocals Vol2/Boris/Death/Soldier_Boris_Death_5.m4a",
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Human Vocals Vol2/Boris/Death/Soldier_Boris_Death_6.m4a"
         ],
-        "creatures": [],
+        "creatures": [
+            "Tough"
+        ],
         "keywords": [
             "Cecaelia Trapper",
             "Kovintus Geomancer",
@@ -2801,7 +2817,8 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Human Vocals Vol2/Hunter/Death/Soldier_Hunter_Scream_6.m4a"
         ],
         "creatures": [
-            "Lawbringer Warpriest"
+            "Lawbringer Warpriest",
+            "Bounty Hunter"
         ],
         "keywords": [],
         "traits": [
@@ -2871,7 +2888,8 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Gamemaster_Audio_Human_Vocalizations/Human Male C/voice_male_c_death_17.m4a"
         ],
         "creatures": [
-            "Coarti"
+            "Coarti",
+            "Security Goon"
         ],
         "keywords": [
             "caligni slayer",
@@ -2942,7 +2960,9 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Gamemaster_Audio_Human_Vocalizations/Human Male D/voice_male_d_death_11.m4a",
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Gamemaster_Audio_Human_Vocalizations/Human Male D/voice_male_d_death_12.m4a"
         ],
-        "creatures": [],
+        "creatures": [
+            "Ganglord"
+        ],
         "keywords": [
             "Maftet Guardian"
         ],
@@ -3045,7 +3065,9 @@
             "modules/pf2e-creature-sounds/sounds/SamiOli Studios/benhuman/benhuman-death-4.m4a",
             "modules/pf2e-creature-sounds/sounds/SamiOli Studios/benhuman/benhuman-death-5.m4a"
         ],
-        "creatures": [],
+        "creatures": [
+            "Converted Local"
+        ],
         "keywords": [
             "Caligni Caller",
             "Procyal"
@@ -3131,7 +3153,9 @@
             "modules/pf2e-creature-sounds/sounds/SamiOli Studios/olihuman/olihuman-death-4.m4a",
             "modules/pf2e-creature-sounds/sounds/SamiOli Studios/olihuman/olihuman-death-5.m4a"
         ],
-        "creatures": [],
+        "creatures": [
+            "Admin Employee of the Month"
+        ],
         "keywords": [],
         "traits": [
             "male",
@@ -3239,7 +3263,9 @@
             "modules/pf2e-creature-sounds/sounds/SamiOli Studios/samihuman/samihuman-death-8.m4a",
             "modules/pf2e-creature-sounds/sounds/SamiOli Studios/samihuman/samihuman-death-9.m4a"
         ],
-        "creatures": [],
+        "creatures": [
+            "Credshark"
+        ],
         "keywords": [],
         "traits": [
             "male",
@@ -3760,7 +3786,14 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Animal_Monster/Beast/Death/Beast_Dead-003.m4a"
         ],
         "creatures": [
-            "Benthic Worm"
+            "Benthic Worm",
+            "Girendal",
+            "Kaylix",
+            "Reylag",
+            "Nacle",
+            "Braantu",
+            "Bloodbrother",
+            "Unspooled Vestige"
         ],
         "keywords": [
             "catoblepas",
@@ -4553,7 +4586,9 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Gamemaster Audio - Pro Sound Collection/Voice/Goblin Fairy/goblin_fairy_death_pain_03.m4a",
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Gamemaster Audio - Pro Sound Collection/Voice/Goblin Fairy/goblin_fairy_death_pain_04.m4a"
         ],
-        "creatures": [],
+        "creatures": [
+            "Shiptreek Crew"
+        ],
         "keywords": [
             "fairy",
             "brownie",
@@ -5720,7 +5755,8 @@
         "creatures": [
             "Glass Golem",
             "Crystal Sentinel",
-            "Sceaduinar"
+            "Sceaduinar",
+            "Facet Guardian"
         ],
         "keywords": [
             "crystal-pulse construct",
@@ -6247,7 +6283,10 @@
             "Stalker Automaton",
             "Swordkeeper",
             "Assault Alloy",
-            "Alchemical Golem"
+            "Alchemical Golem",
+            "Animated Fire Extinguisher",
+            "Solar Parade Float",
+            "The Harvest"
         ],
         "keywords": [
             "war machine",
