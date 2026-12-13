@@ -75,7 +75,11 @@
             "tzitzimitl",
             "augnagar",
             "cave worm",
-            "magma worm"
+            "magma worm",
+            "dust worm",
+            "drillworm",
+            "surnoch",
+            "nyssholora"
         ],
         "traits": [],
         "size": -1
@@ -223,7 +227,11 @@
             "empress mage-eater worm",
             "empress necril worm",
             "eurypterid",
-            "thulgant"
+            "thulgant",
+            "skarak",
+            "apari",
+            "renkroda",
+            "ichor mite"
         ],
         "traits": [],
         "size": 3
@@ -316,7 +324,8 @@
         ],
         "creatures": [
             "Flaming Skull",
-            "Shade (Boneyard)"
+            "Shade (Boneyard)",
+            "Corpse Fleet Officer"
         ],
         "keywords": [
             "necrophidius",
@@ -324,7 +333,8 @@
             "thanadaemon",
             "vrykolakas",
             "draugr",
-            "skeleton"
+            "skeleton",
+            "vorthuul"
         ],
         "traits": [
             "skeleton",
@@ -358,9 +368,13 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Khron_Monster_Library/Spectre/Spectre_Death/CREAEthr_Spectre_Death_04.m4a",
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Khron_Monster_Library/Spectre/Spectre_Death/CREAEthr_Spectre_Death_05.m4a"
         ],
-        "creatures": [],
+        "creatures": [
+            "Digital Ghost Vidgamer",
+            "Digital Ghost Researcher"
+        ],
         "keywords": [
-            "vampiric mist"
+            "vampiric mist",
+            "driftdead"
         ],
         "traits": [
             "incorporeal",
@@ -414,7 +428,8 @@
             "wihsaak",
             "solifugid",
             "lovelorn",
-            "ostovite"
+            "ostovite",
+            "empathnid"
         ],
         "traits": [],
         "size": 0
@@ -600,7 +615,8 @@
         ],
         "creatures": [],
         "keywords": [
-            "kraken"
+            "kraken",
+            "reculobutapus"
         ],
         "traits": [],
         "size": -1
@@ -679,7 +695,11 @@
             "Terror Shrike",
             "Tidehawk",
             "Alce",
-            "Nosoi"
+            "Nosoi",
+            "sharpwing",
+            "cyberwing",
+            "skreechree",
+            "garaggakal"
         ],
         "traits": [],
         "size": -1
@@ -1081,7 +1101,9 @@
             "Kurobozu",
             "Trailgaunt",
             "Graveknight",
-            "Skulltaker"
+            "Skulltaker",
+            "corpse fleet",
+            "wight"
         ],
         "traits": [
             "wight"
@@ -1113,7 +1135,9 @@
             "Grim Reaper",
             "Shade (Astral Plane)"
         ],
-        "keywords": [],
+        "keywords": [
+            "draiclipsed"
+        ],
         "traits": [
             "incorporeal",
             "wraith",
@@ -1564,7 +1588,8 @@
         "creatures": [
             "Giant Frog",
             "Slurk",
-            "Shade (Outer Rifts)"
+            "Shade (Outer Rifts)",
+            "Robotic Oil"
         ],
         "keywords": [
             "flesh golem",
@@ -1676,7 +1701,8 @@
             "Eseneth",
             "Lacridaemon",
             "Nightgaunt",
-            "Vanyver"
+            "Vanyver",
+            "nihili"
         ],
         "traits": [
             "shade"
@@ -1711,7 +1737,10 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Humanoid_Creatures_2/Male_Zombie/CREAHmn_Zombie Death Quick Short Snarling Snorty Breathy 05_ESM_HC2.m4a",
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Humanoid_Creatures_2/Male_Zombie/CREAHmn_Zombie Death Throaty Snarling Airy Breathy Short 06_ESM_HC2.m4a"
         ],
-        "creatures": [],
+        "creatures": [
+            "Crest-Eater Necrograft Zombie",
+            "Squox Biotech Zombie"
+        ],
         "keywords": [
             "void zombie",
             "yellow musk thrall",
@@ -1719,10 +1748,16 @@
             "Incutilis",
             "Severed Head",
             "herexen",
-            "bodak"
+            "bodak",
+            "irradiated undead",
+            "bonecrusher",
+            "rigor mortic",
+            "cephalaspis corpse",
+            "nuclear mummy"
         ],
         "traits": [
-            "zombie"
+            "zombie",
+            "elindrian"
         ],
         "size": -1
     },
@@ -1792,7 +1827,15 @@
             "human",
             "halfling",
             "dwarf",
-            "centaur"
+            "centaur",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -1827,7 +1870,15 @@
             "human",
             "halfling",
             "elf",
-            "centaur"
+            "centaur",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -1889,7 +1940,15 @@
             "human",
             "halfling",
             "elf",
-            "centaur"
+            "centaur",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -1946,7 +2005,15 @@
             "halfling",
             "elf",
             "gnome",
-            "merfolk"
+            "merfolk",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -2000,7 +2067,15 @@
             "human",
             "halfling",
             "dwarf",
-            "centaur"
+            "centaur",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -2062,7 +2137,15 @@
             "human",
             "halfling",
             "dwarf",
-            "centaur"
+            "centaur",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -2118,7 +2201,15 @@
             "human",
             "halfling",
             "elf",
-            "centaur"
+            "centaur",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -2166,7 +2257,15 @@
             "human",
             "halfling",
             "elf",
-            "centaur"
+            "centaur",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -2231,7 +2330,15 @@
             "human",
             "halfling",
             "dwarf",
-            "centaur"
+            "centaur",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -2286,7 +2393,15 @@
             "human",
             "halfling",
             "dwarf",
-            "centaur"
+            "centaur",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -2323,7 +2438,15 @@
             "human",
             "halfling",
             "dwarf",
-            "centaur"
+            "centaur",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -2366,7 +2489,15 @@
             "female",
             "human",
             "halfling",
-            "centaur"
+            "centaur",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -2424,7 +2555,15 @@
             "male",
             "human",
             "halfling",
-            "elf"
+            "elf",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -2465,7 +2604,15 @@
             "male",
             "human",
             "halfling",
-            "elf"
+            "elf",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -2530,7 +2677,15 @@
             "halfling",
             "elf",
             "gnome",
-            "dwarf"
+            "dwarf",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -2586,7 +2741,15 @@
             "elf",
             "gnome",
             "dwarf",
-            "merfolk"
+            "merfolk",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -2647,7 +2810,15 @@
             "halfling",
             "elf",
             "gnome",
-            "dwarf"
+            "dwarf",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -2714,7 +2885,15 @@
             "halfling",
             "dwarf",
             "centaur",
-            "merfolk"
+            "merfolk",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -2772,7 +2951,15 @@
             "human",
             "halfling",
             "dwarf",
-            "centaur"
+            "centaur",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -2822,7 +3009,10 @@
             "wayang"
         ],
         "traits": [
-            "goblin"
+            "goblin",
+            "ysoki",
+            "ratfolk",
+            "skittermander"
         ],
         "size": 1
     },
@@ -2864,7 +3054,15 @@
             "male",
             "human",
             "dwarf",
-            "halfling"
+            "halfling",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -2939,7 +3137,15 @@
             "male",
             "human",
             "dwarf",
-            "halfling"
+            "halfling",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -3038,7 +3244,15 @@
         "traits": [
             "male",
             "human",
-            "halfling"
+            "halfling",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -3097,7 +3311,8 @@
         "traits": [
             "male",
             "lizardfolk",
-            "serpentfolk"
+            "serpentfolk",
+            "vesk"
         ],
         "size": 2
     },
@@ -3147,7 +3362,15 @@
         ],
         "traits": [
             "male",
-            "human"
+            "human",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": 2
     },
@@ -3380,7 +3603,8 @@
             "unicorn",
             "pegasus",
             "yzobu",
-            "pony"
+            "pony",
+            "bronco"
         ],
         "traits": [],
         "size": -1
@@ -3479,7 +3703,8 @@
             "coatl",
             "raktavarna",
             "vicharamuni",
-            "anaconda"
+            "anaconda",
+            "glass serpent"
         ],
         "traits": [],
         "size": -1
@@ -3506,7 +3731,9 @@
             "bear",
             "wolverine",
             "kokogiak",
-            "megalictis"
+            "megalictis",
+            "ranonek",
+            "ignurso"
         ],
         "traits": [],
         "size": -1
@@ -3540,7 +3767,11 @@
             "giant pangolin",
             "rhinoceros",
             "hodag",
-            "chupacabra"
+            "chupacabra",
+            "crest-eater",
+            "khefak",
+            "karkono",
+            "tardigrade"
         ],
         "traits": [],
         "size": -1
@@ -3627,7 +3858,10 @@
             "cave fisher",
             "crab",
             "irlgaunt",
-            "gongorinan"
+            "gongorinan",
+            "corchaaz",
+            "atlapak",
+            "shroomclaw"
         ],
         "traits": [],
         "size": -1
@@ -3666,7 +3900,9 @@
             "werecrocodile",
             "ximtal",
             "zetogeki",
-            "deinosuchus"
+            "deinosuchus",
+            "crested darrok",
+            "veolisk"
         ],
         "traits": [],
         "size": -1
@@ -3703,7 +3939,11 @@
             "Misery Siktempora",
             "Quintessivore"
         ],
-        "traits": [],
+        "traits": [
+            "shirren",
+            "atraxid",
+            "kucharn"
+        ],
         "size": -1
     },
     "Demon": {
@@ -3929,7 +4169,10 @@
         "creatures": [
             "Gunpowder Ooze"
         ],
-        "keywords": [],
+        "keywords": [
+            "flayer leech",
+            "diatha"
+        ],
         "traits": [],
         "size": -1
     },
@@ -4223,9 +4466,19 @@
         "creatures": [],
         "keywords": [
             "mosquito swarm",
-            "hellwasp swarm"
+            "hellwasp swarm",
+            "mechanolocust"
         ],
-        "traits": [],
+        "traits": [
+            [
+                "kucharn",
+                "swarm"
+            ],
+            [
+                "swarm",
+                "tech"
+            ]
+        ],
         "size": -1
     },
     "goblin_fairy": {
@@ -4307,7 +4560,12 @@
             "Gathlain Wanderer",
             "Kodama",
             "Shikigami",
-            "soulbound doll"
+            "soulbound doll",
+            "asteray",
+            "obrhinnshee",
+            "emvermod",
+            "hesper",
+            "kuriaku"
         ],
         "traits": [
             "sprite"
@@ -4344,7 +4602,8 @@
             "topiary"
         ],
         "traits": [
-            "plant"
+            "plant",
+            "fungus"
         ],
         "size": -1
     },
@@ -4571,7 +4830,15 @@
         "traits": [
             "male",
             "human",
-            "halfling"
+            "halfling",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": -1
     },
@@ -4613,7 +4880,15 @@
             "human",
             "halfling",
             "dwarf",
-            "centaur"
+            "centaur",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": -1
     },
@@ -4656,7 +4931,15 @@
             "human",
             "halfling",
             "dwarf",
-            "centaur"
+            "centaur",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": -1
     },
@@ -4787,7 +5070,15 @@
         "traits": [
             "male",
             "human",
-            "halfling"
+            "halfling",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": -1
     },
@@ -4858,7 +5149,15 @@
         "traits": [
             "male",
             "human",
-            "halfling"
+            "halfling",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": -1
     },
@@ -4897,7 +5196,15 @@
             "male",
             "human",
             "halfling",
-            "dwarf"
+            "dwarf",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": -1
     },
@@ -4936,7 +5243,15 @@
             "male",
             "human",
             "dwarf",
-            "centaur"
+            "centaur",
+            "android",
+            "kasatha",
+            "lashunta",
+            "pahtra",
+            "vlaka",
+            "ryphorian",
+            "coshyco",
+            "sarcesian"
         ],
         "size": -1
     },
@@ -5249,7 +5564,12 @@
             "Electric Eel"
         ],
         "keywords": [
-            "galvo"
+            "galvo",
+            "electrovore",
+            "tregalxi",
+            "radiation crawler",
+            "living virus",
+            "malevolent ai"
         ],
         "traits": [],
         "size": -1
@@ -5278,7 +5598,9 @@
             "Exscinder",
             "Shade (Plane of Fire)"
         ],
-        "keywords": [],
+        "keywords": [
+            "thermatrod"
+        ],
         "traits": [
             [
                 "elemental",
@@ -5326,7 +5648,8 @@
             "deimavigga",
             "astradaemon",
             "gylou",
-            "lich"
+            "lich",
+            "necrovite"
         ],
         "traits": [],
         "size": -1
@@ -5398,7 +5721,11 @@
             "Crystal Sentinel",
             "Sceaduinar"
         ],
-        "keywords": [],
+        "keywords": [
+            "crystal-pulse construct",
+            "shimmerstone sentinel",
+            "finitrium fatebender"
+        ],
         "traits": [],
         "size": -1
     },
@@ -5519,7 +5846,8 @@
             "chameleon",
             "gecko",
             "monitor lizard",
-            "compsognathus"
+            "compsognathus",
+            "zitteroc"
         ],
         "traits": [],
         "size": -1
@@ -5760,7 +6088,9 @@
             "soulrider",
             "corpselight"
         ],
-        "traits": [],
+        "traits": [
+            "spectra"
+        ],
         "size": -1
     },
     "Aquatic": {
@@ -5918,8 +6248,21 @@
             "Assault Alloy",
             "Alchemical Golem"
         ],
-        "keywords": [],
-        "traits": [],
+        "keywords": [
+            "war machine",
+            "drone",
+            "acsie",
+            "shipbreaker",
+            "animated firearm",
+            "animated tech armor"
+        ],
+        "traits": [
+            "robot",
+            [
+                "construct",
+                "tech"
+            ]
+        ],
         "size": -1
     },
     "Construct - Wood": {
@@ -6069,7 +6412,9 @@
             "akhana",
             "pleroma"
         ],
-        "traits": [],
+        "traits": [
+            "psychopomp"
+        ],
         "size": -1
     },
     "Badger": {
@@ -6117,7 +6462,9 @@
         ],
         "keywords": [
             "bat swarm",
-            "giant bat"
+            "giant bat",
+            "kaukariki",
+            "void hemovore"
         ],
         "traits": [],
         "size": -1
@@ -6142,7 +6489,8 @@
         "keywords": [
             "elk",
             "megaloceros",
-            "caribou"
+            "caribou",
+            "arabuk"
         ],
         "traits": [],
         "size": -1
@@ -6303,7 +6651,8 @@
         ],
         "creatures": [],
         "keywords": [
-            "squirrel"
+            "squirrel",
+            "squox"
         ],
         "traits": [],
         "size": -1
@@ -6329,7 +6678,11 @@
             "Balaena"
         ],
         "keywords": [
-            "whale"
+            "whale",
+            "oma",
+            "cloud ray",
+            "cloud skate",
+            "dust manta"
         ],
         "traits": [],
         "size": -1
@@ -6354,7 +6707,10 @@
         "keywords": [
             "wolf",
             "warg",
-            "witchwarg"
+            "witchwarg",
+            "tashtari",
+            "corzad",
+            "caypin"
         ],
         "traits": [],
         "size": -1
@@ -6395,7 +6751,10 @@
             "Rat"
         ],
         "keywords": [
-            "rat swarm"
+            "rat swarm",
+            "scrap rat",
+            "tool rat",
+            "pachinyam"
         ],
         "traits": [],
         "size": -1
@@ -6440,7 +6799,8 @@
         "creatures": [],
         "keywords": [
             "moose",
-            "bison"
+            "bison",
+            "quildebeest"
         ],
         "traits": [],
         "size": -1
