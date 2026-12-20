@@ -1740,6 +1740,8 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Humanoid_Creatures_2/Male_Zombie/CREAHmn_Zombie Death Throaty Snarling Airy Breathy Short 06_ESM_HC2.m4a"
         ],
         "creatures": [
+            "Crest-Eater Necrograft Zombie",
+            "Squox Biotech Zombie",
             "Xoalat"
         ],
         "keywords": [
