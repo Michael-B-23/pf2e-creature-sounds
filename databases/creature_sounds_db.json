@@ -23,9 +23,7 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Khron_Monster_Library/Aberration/Aberration_Death/CREAHmn_Aberration_Death_04.m4a",
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Khron_Monster_Library/Aberration/Aberration_Death/CREAHmn_Aberration_Death_05.m4a"
         ],
-        "creatures": [
-            "Appendage Cluster"
-        ],
+        "creatures": [],
         "keywords": [
             "destrachan",
             "isgulug",
@@ -229,11 +227,7 @@
             "empress mage-eater worm",
             "empress necril worm",
             "eurypterid",
-            "thulgant",
-            "skarak",
-            "apari",
-            "renkroda",
-            "ichor mite"
+            "thulgant"
         ],
         "traits": [],
         "size": 3
@@ -1752,11 +1746,9 @@
             "Severed Head",
             "herexen",
             "bodak",
-            "irradiated undead",
             "bonecrusher",
             "rigor mortic",
-            "cephalaspis corpse",
-            "nuclear mummy"
+            "cephalaspis corpse"
         ],
         "traits": [
             "zombie",
@@ -1834,7 +1826,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -1877,7 +1868,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -1947,7 +1937,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -2013,7 +2002,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -2077,7 +2065,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -2149,7 +2136,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -2215,7 +2201,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -2273,7 +2258,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -2347,7 +2331,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -2411,7 +2394,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -2457,7 +2439,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -2508,7 +2489,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -2574,7 +2554,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -2623,7 +2602,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -2697,7 +2675,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -2763,7 +2740,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -2833,7 +2809,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -2909,7 +2884,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -2977,7 +2951,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -3082,7 +3055,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -3167,7 +3139,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -3276,7 +3247,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -3339,8 +3309,7 @@
         "traits": [
             "male",
             "lizardfolk",
-            "serpentfolk",
-            "vesk"
+            "serpentfolk"
         ],
         "size": 2
     },
@@ -3394,7 +3363,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -3803,8 +3771,6 @@
             "rhinoceros",
             "hodag",
             "chupacabra",
-            "crest-eater",
-            "khefak",
             "karkono",
             "tardigrade"
         ],
@@ -3935,9 +3901,7 @@
             "werecrocodile",
             "ximtal",
             "zetogeki",
-            "deinosuchus",
-            "crested darrok",
-            "veolisk"
+            "deinosuchus"
         ],
         "traits": [],
         "size": -1
@@ -3976,9 +3940,7 @@
         ],
         "traits": [
             "shirren",
-            "atraxid",
-            "kucharn",
-            "jinsul"
+            "atraxid"
         ],
         "size": -1
     },
@@ -4205,10 +4167,7 @@
         "creatures": [
             "Gunpowder Ooze"
         ],
-        "keywords": [
-            "flayer leech",
-            "diatha"
-        ],
+        "keywords": [],
         "traits": [],
         "size": -1
     },
@@ -4872,7 +4831,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -4922,7 +4880,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -4973,7 +4930,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -5112,7 +5068,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -5191,7 +5146,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -5238,7 +5192,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -5285,7 +5238,6 @@
             "android",
             "kasatha",
             "lashunta",
-            "pahtra",
             "vlaka",
             "ryphorian",
             "coshyco",
@@ -5885,8 +5837,7 @@
             "chameleon",
             "gecko",
             "monitor lizard",
-            "compsognathus",
-            "zitteroc"
+            "compsognathus"
         ],
         "traits": [],
         "size": -1
@@ -6751,8 +6702,7 @@
             "warg",
             "witchwarg",
             "tashtari",
-            "corzad",
-            "caypin"
+            "corzad"
         ],
         "traits": [],
         "size": -1
@@ -6950,6 +6900,328 @@
             "angel",
             "female"
         ],
+        "size": -1
+    },
+    "Ovani_Alien_Lizard": {
+        "display_name": "Alien Lizard",
+        "category": "Dragons, Dinosaurs & Reptiles",
+        "notes": "OvaniSound (from upstream PR #30)",
+        "hurt_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Lizard Pain 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Lizard Pain 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Lizard Pain 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Lizard Pain 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Lizard Pain 005.ogg"
+        ],
+        "attack_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Lizard Attack 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Lizard Attack 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Lizard Attack 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Lizard Attack 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Lizard Attack 005.ogg"
+        ],
+        "death_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Lizard Death 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Lizard Death 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Lizard Death 003.ogg"
+        ],
+        "creatures": [],
+        "keywords": [
+            "zitteroc",
+            "crested darrok",
+            "veolisk"
+        ],
+        "traits": [
+            "vesk"
+        ],
+        "size": -1
+    },
+    "Ovani_Alien_Cat": {
+        "display_name": "Alien Cat",
+        "category": "Fey & Aliens",
+        "notes": "OvaniSound (from upstream PR #30)",
+        "hurt_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Cat Pain 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Cat Pain 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Cat Pain 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Cat Pain 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Cat Pain 005.ogg"
+        ],
+        "attack_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Cat Attack 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Cat Attack 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Cat Attack 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Cat Attack 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Cat Attack 005.ogg"
+        ],
+        "death_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Cat Death 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Cat Death 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Alien Cat Death 003.ogg"
+        ],
+        "creatures": [],
+        "keywords": [
+            "caypin"
+        ],
+        "traits": [
+            "pahtra"
+        ],
+        "size": -1
+    },
+    "Ovani_Mineral_Insectoid": {
+        "display_name": "Mineral Insectoid",
+        "category": "Insects & Swarms",
+        "notes": "OvaniSound (from upstream PR #30)",
+        "hurt_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Mineral Insectoid Pain 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Mineral Insectoid Pain 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Mineral Insectoid Pain 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Mineral Insectoid Pain 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Mineral Insectoid Pain 005.ogg"
+        ],
+        "attack_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Mineral Insectoid Attack 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Mineral Insectoid Attack 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Mineral Insectoid Attack 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Mineral Insectoid Attack 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Mineral Insectoid Attack 005.ogg"
+        ],
+        "death_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Mineral Insectoid Death 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Mineral Insectoid Death 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Mineral Insectoid Death 003.ogg"
+        ],
+        "creatures": [],
+        "keywords": [
+            "renkroda",
+            "skarak",
+            "apari"
+        ],
+        "traits": [
+            "jinsul",
+            "kucharn"
+        ],
+        "size": -1
+    },
+    "Ovani_Atomic_Zombie": {
+        "display_name": "Atomic Zombie",
+        "category": "Undead & Spirits",
+        "notes": "OvaniSound (from upstream PR #30)",
+        "hurt_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Atomic Zombie Pain 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Atomic Zombie Pain 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Atomic Zombie Pain 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Atomic Zombie Pain 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Atomic Zombie Pain 005.ogg"
+        ],
+        "attack_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Atomic Zombie Attack 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Atomic Zombie Attack 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Atomic Zombie Attack 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Atomic Zombie Attack 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Atomic Zombie Attack 005.ogg"
+        ],
+        "death_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Atomic Zombie Death 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Atomic Zombie Death 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Atomic Zombie Death 003.ogg"
+        ],
+        "creatures": [],
+        "keywords": [
+            "irradiated undead",
+            "nuclear mummy"
+        ],
+        "traits": [],
+        "size": -1
+    },
+    "Ovani_Nuclear_Boar": {
+        "display_name": "Nuclear Boar",
+        "category": "Beasts & Large Animals",
+        "notes": "OvaniSound (from upstream PR #30)",
+        "hurt_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Nuclear Boar Pain 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Nuclear Boar Pain 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Nuclear Boar Pain 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Nuclear Boar Pain 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Nuclear Boar Pain 005.ogg"
+        ],
+        "attack_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Nuclear Boar Attack 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Nuclear Boar Attack 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Nuclear Boar Attack 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Nuclear Boar Attack 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Nuclear Boar Attack 005.ogg"
+        ],
+        "death_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Nuclear Boar Death 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Nuclear Boar Death 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Nuclear Boar Death 003.ogg"
+        ],
+        "creatures": [],
+        "keywords": [
+            "khefak",
+            "crest-eater"
+        ],
+        "traits": [],
+        "size": -1
+    },
+    "Ovani_Labspawn": {
+        "display_name": "Labspawn",
+        "category": "Monstrosities & Aberrations",
+        "notes": "OvaniSound (from upstream PR #30)",
+        "hurt_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Labspawn Pain 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Labspawn Pain 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Labspawn Pain 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Labspawn Pain 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Labspawn Pain 005.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Labspawn Pain 006.ogg"
+        ],
+        "attack_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Labspawn Attack 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Labspawn Attack 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Labspawn Attack 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Labspawn Attack 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Labspawn Attack 005.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Labspawn Attack 006.ogg"
+        ],
+        "death_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Labspawn Death 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Labspawn Death 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Labspawn Death 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Labspawn Death 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Labspawn Death 005.ogg"
+        ],
+        "creatures": [
+            "Converted Khefak"
+        ],
+        "keywords": [],
+        "traits": [
+            "mutant"
+        ],
+        "size": -1
+    },
+    "Ovani_Plagued": {
+        "display_name": "Plagued",
+        "category": "Undead & Spirits",
+        "notes": "OvaniSound (from upstream PR #30)",
+        "hurt_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Plagued Pain 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Plagued Pain 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Plagued Pain 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Plagued Pain 004.ogg"
+        ],
+        "attack_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Plagued Attack 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Plagued Attack 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Plagued Attack 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Plagued Attack 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Plagued Attack 005.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Plagued Attack 006.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Plagued Attack 007.ogg"
+        ],
+        "death_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Plagued Death 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Plagued Death 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Plagued Death 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Plagued Death 004.ogg"
+        ],
+        "creatures": [],
+        "keywords": [
+            "infected"
+        ],
+        "traits": [],
+        "size": -1
+    },
+    "Ovani_Gurgler": {
+        "display_name": "Gurgler",
+        "category": "Constructs, Oozes & Plants",
+        "notes": "OvaniSound (from upstream PR #30)",
+        "hurt_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Gurgler Pain 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Gurgler Pain 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Gurgler Pain 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Gurgler Pain 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Gurgler Pain 005.ogg"
+        ],
+        "attack_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Gurgler Attack 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Gurgler Attack 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Gurgler Attack 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Gurgler Attack 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Gurgler Attack 005.ogg"
+        ],
+        "death_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/GurglerDeath 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/GurglerDeath 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/GurglerDeath 003.ogg"
+        ],
+        "creatures": [
+            "Appendage Cluster"
+        ],
+        "keywords": [
+            "flayer leech",
+            "diatha"
+        ],
+        "traits": [],
+        "size": -1
+    },
+    "Ovani_Toilet_Crawler": {
+        "display_name": "Toilet Crawler",
+        "category": "Insects & Swarms",
+        "notes": "OvaniSound (from upstream PR #30)",
+        "hurt_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Toilet Crawler Pain 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Toilet Crawler Pain 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Toilet Crawler Pain 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Toilet Crawler Pain 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Toilet Crawler Pain 005.ogg"
+        ],
+        "attack_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Toilet Crawler Attack 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Toilet Crawler Attack 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Toilet Crawler Attack 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Toilet Crawler Attack 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Toilet Crawler Attack 005.ogg"
+        ],
+        "death_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Toilet Crawler Death 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Toilet Crawler Death 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Mutant/Toilet Crawler Death 003.ogg"
+        ],
+        "creatures": [],
+        "keywords": [
+            "ichor mite"
+        ],
+        "traits": [],
+        "size": -1
+    },
+    "Ovani_Malcubus": {
+        "display_name": "Malcubus",
+        "category": "Fiends & Outsiders",
+        "notes": "OvaniSound (from upstream PR #30)",
+        "hurt_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Malcubus Pain 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Malcubus Pain 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Malcubus Pain 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Malcubus Pain 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Malcubus Pain 005.ogg"
+        ],
+        "attack_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Malcubus Attack 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Malcubus Attack 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Malcubus Attack 003.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Malcubus Attack 004.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Malcubus Attack 005.ogg"
+        ],
+        "death_sounds": [
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Malcubus Death 001.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Malcubus Death 002.ogg",
+            "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Malcubus Death 003.ogg"
+        ],
+        "creatures": [],
+        "keywords": [],
+        "traits": [],
         "size": -1
     }
 }
