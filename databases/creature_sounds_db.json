@@ -798,7 +798,12 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Evolved_Game_Creatures/Treant/Treant_Monster_Death_3_Tree_Creature_Groan_Pain_Hurt_Moan_Die.m4a"
         ],
         "creatures": [
-            "Doldrums Heap"
+            "Doldrums Heap",
+            "Supenga Titan",
+            "Moonflower",
+            "Sapling Oracle of Oras",
+            "Mannoq Beast",
+            "Void Palm"
         ],
         "keywords": [
             "arboreal",
@@ -1418,7 +1423,12 @@
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Humanoid_Creatures_2/Male_Brute/CREAHmn_Brute Death Short Quick Dying Roar Loud 04_ESM_HC2.m4a",
             "modules/pf2e-creature-sounds/sounds/GameDevMarket/Humanoid_Creatures_2/Male_Brute/CREAHmn_Brute Death Short Roaring Dying Painful Groan 05_ESM_HC2.m4a"
         ],
-        "creatures": [],
+        "creatures": [
+            "Rip",
+            "Tear",
+            "Bo-Shek",
+            "Aruk"
+        ],
         "keywords": [
             "minotaur",
             "yeti",
@@ -6239,7 +6249,8 @@
             "Alchemical Golem",
             "Animated Fire Extinguisher",
             "Solar Parade Float",
-            "The Harvest"
+            "The Harvest",
+            "Brekk, Devourer Longtooth"
         ],
         "keywords": [
             "war machine",
@@ -6399,7 +6410,10 @@
         "creatures": [
             "Melody on the Wind",
             "Shade (Creation's Forge)",
-            "Consonite Choir"
+            "Consonite Choir",
+            "Sapient Green Orb",
+            "Sapient Purple Orb",
+            "Faltering Sapient Green Orb"
         ],
         "keywords": [
             "akhana",
@@ -6991,11 +7005,14 @@
             "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Mineral Insectoid Death 002.ogg",
             "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Alien/Mineral Insectoid Death 003.ogg"
         ],
-        "creatures": [],
+        "creatures": [
+            "Nursery Drone"
+        ],
         "keywords": [
             "renkroda",
             "skarak",
-            "apari"
+            "apari",
+            "terminite"
         ],
         "traits": [
             "jinsul",
@@ -7057,7 +7074,9 @@
             "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Nuclear Boar Death 002.ogg",
             "modules/pf2e-creature-sounds/sounds/OvaniSound/Mutated_Beings/Beast/Nuclear Boar Death 003.ogg"
         ],
-        "creatures": [],
+        "creatures": [
+            "Cy-Boar"
+        ],
         "keywords": [
             "khefak",
             "crest-eater"
